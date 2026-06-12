@@ -16,7 +16,7 @@
 - 💡 I enjoy creating intelligent dashboards, productivity tools, and modern web systems  
 - 🧩 I believe every line of code should be **functional, meaningful, and aesthetic**
 
-📁 **Portfolio:** [MY PORTFOLIO](https://4ak45h.github.io/akash_portfolio/)  
+📁 **Portfolio:** [MY PORTFOLIO](https://akash-jatikart.vercel.app/)  
 
 ---
 
@@ -57,7 +57,7 @@
   <a href="https://www.linkedin.com/in/akashjatikart/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0e76a8?logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://4ak45h.github.io/akash_portfolio/" target="_blank">
+  <a href="https://akash-jatikart.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/-Portfolio-000?logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:akashjatikart@gmail.com">
