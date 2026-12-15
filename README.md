@@ -268,17 +268,6 @@ Worked on application modules for a healthcare management system, contributing t
 
 <br/><br/>
 
-### Contribution Graph
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=4ak45h&bg_color=0D1117&color=A99AFF&line=7B68EE&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
-
-<br/><br/>
-
-### Contribution Snake
-
-<img width="100%" src="https://raw.githubusercontent.com/4ak45h/4ak45h/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake"/>
-
-<br/><br/>
 
 ### Developer Score
 
