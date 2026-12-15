@@ -7,7 +7,7 @@
 <a href="https://ghfind.com/u/4ak45h?ref=badge">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/4ak45h?variant=strip&theme=dark"/>
-<img src="https://ghfind.com/api/card/mini/4ak45h?variant=strip&theme=light" width="420" alt="GitHub Roast Developer Score"/>
+<img src="https://ghfind.com/api/card/mini/4ak45h?variant=strip&theme=dark" width="420" alt="GitHub Roast Developer Score"/>
 </picture>
 </a>
 
@@ -268,14 +268,6 @@ Worked on application modules for a healthcare management system, contributing t
 
 <br/><br/>
 
-
-### Developer Score
-
-<a href="https://ghfind.com/u/4ak45h?ref=badge">
-<img src="https://ghfind.com/api/card/mini/4ak45h?variant=strip&theme=dark" width="420" alt="GitHub Roast Score"/>
-</a>
-
-</div>
 
 ---
 
